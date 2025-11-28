@@ -1,0 +1,145 @@
+/* Global layout and feature styles for the app */
+
+:root {
+  --max-width: 1280px;
+  --pad: 2rem;
+  --muted: #888;
+  --border: #eee;
+  --btn-bg: #f5f5f5;
+  --btn-border: #444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #fff;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--pad);
+  text-align: center;
+}
+
+header {
+  margin-bottom: 1.25rem;
+}
+
+nav a {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.card {
+  padding: 2em;
+  background: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  text-align: left;
+}
+
+.read-the-docs {
+  color: var(--muted);
+}
+
+.feature-list {
+  text-align: left;
+  max-width: 720px;
+  margin: 1rem auto;
+}
+
+.feature-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.feature-list li span {
+  color: white;
+  background-color: #333;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-bg);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Add button styling - Green */
+.form-row .btn {
+  background-color: #4CAF50;
+  color: white;
+  border: 1px solid #45a049;
+  padding: 0.5rem 1rem;
+}
+
+.form-row .btn:hover {
+  background-color: #45a049;
+}
+
+/* Remove button styling - Red */
+.feature-list li .btn {
+  background-color: #ff4444;
+  color: white;
+  border: 1px solid #cc0000;
+}
+
+.feature-list li .btn:hover {
+  background-color: #ff0000;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+  align-items: center;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+textarea {
+  padding: 0.35rem;
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font: inherit;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+input[type="text"]::placeholder,
+input[type="date"]::placeholder,
+input[type="email"]::placeholder,
+textarea::placeholder {
+  color: #999;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* subtle animations could go here */
+}
