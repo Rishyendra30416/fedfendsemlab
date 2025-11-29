@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fedfendsemlab/static/css/main.0ea06181.css",
+    "main.js": "/fedfendsemlab/static/js/main.72a34db8.js",
+    "index.html": "/fedfendsemlab/index.html",
+    "main.0ea06181.css.map": "/fedfendsemlab/static/css/main.0ea06181.css.map",
+    "main.72a34db8.js.map": "/fedfendsemlab/static/js/main.72a34db8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0ea06181.css",
+    "static/js/main.72a34db8.js"
+  ]
+}
